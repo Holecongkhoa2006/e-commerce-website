@@ -1,0 +1,2 @@
+C:\Users\THANH TOAN\source\repos\shopthoitrangdanangg\shopthoitrangdanangg\obj\Debug\shopthoitrangdanangg.csproj.CoreCompileInputs.cache
+C:\Users\THANH TOAN\source\repos\shopthoitrangdanangg\shopthoitrangdanangg\obj\Debug\shopthoitrangdanangg.csprojAssemblyReference.cache
